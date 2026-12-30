@@ -155,7 +155,7 @@ This activity helped in understanding manual regression calculations, model buil
 
 The project is deployed using Streamlit Community Cloud.
 
-Live Demo: [Open Project](YOUR_STREAMLIT_URL)
+Live Demo: https://rca-cie2-activity-1-ad3270-eed6agvtd38ka5nwvnr6np.streamlit.app/
 
 Source Code:https://github.com/aditiAD1251/RCA-CIE2-Activity-1-AD3270
 
